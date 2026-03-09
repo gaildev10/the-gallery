@@ -1,0 +1,150 @@
+/* SECTION */
+
+.people-section{
+  background:url("../images/wedding-bg.jpg") center/cover no-repeat;
+  padding:120px 20px;
+  position:relative;
+  margin-top: -60px;
+  }
+  
+  .people-overlay{
+  background:rgba(255,255,255,0.88);
+  padding:80px 20px;
+  text-align:center;
+  }
+  
+  /* TITLE */
+  
+  .people-title{
+  font-size:42px;
+  font-family:serif;
+  margin-bottom:10px;
+  }
+  
+  .people-description{
+  max-width:700px;
+  margin:auto;
+  margin-bottom:60px;
+  color:#555;
+  line-height:1.6;
+  }
+  
+  /* GRID */
+  
+  .people-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:60px;
+  max-width:900px;
+  margin:auto;
+  }
+  
+  /* LAST CARD CENTER */
+  
+  .last-card{
+  grid-column:1 / span 2;
+  justify-self:center;
+  max-width:400px;
+  }
+  
+  /* CARD */
+  
+  .person-card{
+  background:white;
+  padding:50px 30px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  transition:all .35s ease;
+  }
+  
+  .person-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+  }
+  
+  /* PHOTO WRAP */
+  
+  .photo-wrap{
+  position:relative;
+  width:220px;
+  height:220px;
+  margin:auto;
+  margin-bottom:20px;
+  }
+  
+  /* CIRCLE IMAGE */
+  
+  .photo-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+  }
+  
+  /* SOCIAL ICONS */
+  
+  .socials{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  display:flex;
+  gap:10px;
+  opacity:0;
+  transition:.35s;
+  }
+  
+  .photo-wrap:hover .socials{
+  opacity:1;
+  }
+  
+  .socials a{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  background:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+  text-decoration:none;
+  color:#333;
+  box-shadow:0 3px 10px rgba(0,0,0,0.15);
+  }
+  
+  /* TEXT */
+  
+  .person-card h3{
+  margin-top:10px;
+  font-size:22px;
+  }
+  
+  .person-card p{
+  color:#777;
+  }
+  
+  /* FADE ANIMATION */
+  
+  .fade-in{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all .8s ease;
+  }
+  
+  .fade-in.visible{
+  opacity:1;
+  transform:translateY(0);
+  }
+  
+  /* MOBILE */
+  
+  @media(max-width:768px){
+  
+  .people-grid{
+  grid-template-columns:1fr;
+  }
+  
+  .last-card{
+  grid-column:auto;
+  }
+  
+  }

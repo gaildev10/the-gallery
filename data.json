@@ -1,0 +1,53 @@
+{
+  "wedding": [
+    {
+      "id": 1772568000135,
+      "username": "Gail Giles",
+      "description": "Parents of the groom",
+      "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1772567999/ziymkahuieccgnrawgst.jpg",
+      "comments": [
+        {
+          "id": 1772720603886,
+          "name": "Gail Giles",
+          "text": "What a wonderful day!",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": 1772547044947,
+      "username": "Gail Giles",
+      "description": "The Parents",
+      "media": "https://res.cloudinary.com/djjywizmk/video/upload/v1772547043/irgew3lmflp5aw5unv4v.mov",
+      "comments": []
+    }
+  ],
+  "reception": [],
+  "bridal": [],
+  "groom": [],
+  "family": [],
+  "friends": [],
+  "undefined": [],
+  "dinner": [
+    {
+      "id": 1772898719319,
+      "username": "Gail Giles",
+      "description": "Dinner was amazing",
+      "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1772898718/z0z3mjmtqtk8ngjxywrr.png",
+      "comments": []
+    }
+  ],
+  "shower": [],
+  "bride": [],
+  "chance": [],
+  "home": [],
+  "day": [
+    {
+      "id": 1773064747499,
+      "username": "Gail Giles",
+      "description": "cur",
+      "media": "https://res.cloudinary.com/djjywizmk/video/upload/v1773064746/euhkel1j2e8ulwr78mnp.mov",
+      "comments": []
+    }
+  ]
+}

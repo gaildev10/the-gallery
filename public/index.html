@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lauren & Guy's Wedding</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="index-page" data-page="home">
+
+ 
+
+
+  <header class="hero">
+    <div class="hero-content">
+      <h3>October 20, 2024</h3>
+      <h1>Lauren & Guy's Wedding Book</h1>
+      <p>Welcome to our wedding memories.  
+        Explore and relive every beautiful moment.</p>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+  </header>
+
+
+
+  <nav class="nav-buttons">
+    <a href="index.html">Home</a>
+    <a href="bridal_party.html">Crew</a>
+    <a href="wedding.html">Wedding</a>
+    <a href="day.html">20th</a>
+    <a href="dinner.html">Dinner</a>
+    <a href="shower.html">Shower</a>
+    <a href="bride.html">Bride</a>
+    <a href="groom.html">Groom</a>
+    <!-- <a href="chance.html">Chance</a> -->
+  </nav>
+
+
+<section class="featured-image-section">
+  <div class="post">
+    <img src="images/wedding.jpg" alt="Featured Wedding Image">
+  </div>
+</section>
+
+<!-- <section class="upload-section">
+  <form id="uploadForm" enctype="multipart/form-data">
+    <input type="text" name="username" placeholder="Your Name" required>
+    <textarea name="description" placeholder="Write something..."></textarea>
+    <input type="file" name="media" accept="image/*,video/*" required>
+    <button type="submit">Upload</button>
+  </form>
+</section> -->
+
+<div id="gallery"></div>
+
+
+<!-- <div id="confirmModal" class="modal hidden">
+  <div class="modal-content">
+    <p id="confirmMessage">Are you sure?</p>~
+    <div class="modal-buttons">
+      <button id="confirmYes">Yes</button>
+      <button id="confirmNo">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<div id="editModal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Edit Message</h3>
+    <textarea id="editTextArea"></textarea>
+    <div class="modal-actions">
+      <button id="saveEdit">Save</button>
+      <button id="cancelEdit">Cancel</button>
+    </div>
+  </div>
+</div> -->
+
+
+<section class="carousel-section">
+
+  <h2 class="carousel-title">Happily Ever After</h2>
+  
+  <div class="carousel-container">
+  
+  <button class="carousel-btn prev">&#10094;</button>
+  
+  <div class="carousel-track">
+  
+  <div class="carousel-card">
+  <img src="images/wedding-2.JPG">
+  </div>
+  
+  <div class="carousel-card">
+  <img src="images/wedding-1.JPG">
+  </div>
+  
+  <div class="carousel-card">
+  <img src="images/wedding-3.JPG">
+  </div>
+  
+  
+  
+  <div class="carousel-card">
+  <img src="images/wedding-5.JPG">
+  </div>
+  
+  </div>
+  
+  <button class="carousel-btn next">&#10095;</button>
+  
+  </div>
+  
+  </section>
+
+
+<footer>
+  © 2024 Lauren & Guy — With Love
+</footer>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

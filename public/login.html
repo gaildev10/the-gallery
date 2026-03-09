@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Wedding Login</title>
+<link rel="stylesheet" href="css/styles.css">
+
+<style>
+
+/* FULL PAGE BACKGROUND IMAGE */
+.login-page{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:url("images/login-bg.png") center/cover no-repeat;
+}
+
+/* DARK OVERLAY */
+.login-overlay{
+  background:rgba(0,0,0,0.45);
+  padding:50px;
+  border-radius:15px;
+  text-align:center;
+  color:white;
+  width:350px;
+}
+
+/* INPUT */
+.login-overlay input{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border:none;
+  border-radius:8px;
+}
+
+/* BUTTON */
+.login-overlay button{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  cursor:pointer;
+  font-size:16px;
+}
+
+</style>
+</head>
+
+<body class="login-page">
+
+<div class="login-overlay">
+
+<h2>Lauren & Guy's Wedding</h2>
+<p>Enter your name to join</p>
+
+<input id="loginName" placeholder="Your Name">
+
+<button id="enterBtn">Enter</button>
+
+</div>
+
+<script>
+
+document.getElementById("enterBtn").onclick = () => {
+
+  const name = document.getElementById("loginName").value.trim();
+
+  if(!name){
+    alert("Please enter your name");
+    return;
+  }
+
+  localStorage.setItem("weddingUser", name);
+
+  window.location.href = "index.html";
+};
+
+</script>
+
+</body>
+</html>

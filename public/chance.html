@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Wedding</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="chance">
+
+<header class="hero">
+  <!-- <div class="overlay">
+    <button onclick="logout()">Logout</button>
+
+    <p class="date">October 20, 2024</p>
+    <h1>Lauren & Guy's Wedding Book</h1>
+    <p class="welcome">
+      Share your favorite memories 💕
+    </p> -->
+
+    <div class="hero-content">
+
+    <h3>October 20, 2024</h3>
+    <h1>Lauren & Guy's Wedding Book</h1>
+    <p>Share your favorite memories 💕</p>
+
+    <button id="uploadToggle" class="upload-btn" type="button">
+      📷 Upload Media
+    </button>
+
+    <form id="uploadForm" class="hidden">
+      <input type="file" id="mediaInput" name="media" accept="image/*,video/*" required>
+    
+      <input type="text" id="nameInput" placeholder="Your Name" required>
+    
+      <textarea id="descriptionInput" placeholder="Describe your upload..." required></textarea>
+    
+      <button type="button" id="submitUpload">Submit</button>
+    </form>
+  </div>
+</header>
+
+
+<nav class="nav-buttons">
+  <a href="index.html">Home</a>
+  <a href="bridal_party.html">Crew</a>
+  <a href="wedding.html">Wedding</a>
+  <a href="day.html">20th</a>
+  <a href="dinner.html">Dinner</a>
+  <a href="shower.html">Shower</a>
+  <a href="bride.html">Bride</a>
+  <a href="groom.html">Groom</a>
+  <!-- <a href="chance.html">Chance</a> -->
+</nav>
+
+<main id="gallery"></main>
+
+<!-- CONFIRM DELETE MODAL -->
+<div id="confirmModal" class="modal hidden">
+  <div class="modal-content">
+    <p id="confirmMessage">Are you sure?</p>
+    <div class="modal-buttons">
+      <button id="confirmYes">Yes</button>
+      <button id="confirmNo">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- EDIT MODAL -->
+<div id="editModal" class="modal hidden">
+  <div class="modal-content">
+    <h3>Edit Message</h3>
+    <textarea id="editTextArea"></textarea>
+    <div class="modal-actions">
+      <button id="saveEdit">Save</button>
+      <button id="cancelEdit">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
