@@ -59,6 +59,12 @@
     color: black;
   }
   
+.gap {
+  margin-left: 4px;
+}
+ 
+
+
   /* UPLOAD */
   .upload-btn {
     padding: 12px 30px;

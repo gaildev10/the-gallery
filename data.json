@@ -5,7 +5,14 @@
       "username": "Gail Giles",
       "description": "a",
       "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773160671/jjhoh0s05slmdb32bh4s.jpg",
-      "comments": []
+      "comments": [
+        {
+          "id": 1773238165845,
+          "name": "Gail Giles",
+          "text": "comment",
+          "replies": []
+        }
+      ]
     },
     {
       "id": 1773160615805,
@@ -26,7 +33,14 @@
       "username": "Gail Giles",
       "description": "me",
       "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773159023/bhk1p47qpblj98pxjhwf.jpg",
-      "comments": []
+      "comments": [
+        {
+          "id": 1773239086797,
+          "name": "Gail Giles",
+          "text": "comment",
+          "replies": []
+        }
+      ]
     },
     {
       "id": 1772568000135,
@@ -113,7 +127,14 @@
       "username": "Gail Giles",
       "description": "jg",
       "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773161128/pvvzdmywbr95cqbypijn.jpg",
-      "comments": []
+      "comments": [
+        {
+          "id": 1773239526602,
+          "name": "Gail Giles",
+          "text": "com1",
+          "replies": []
+        }
+      ]
     },
     {
       "id": 1773064747499,

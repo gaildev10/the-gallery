@@ -262,6 +262,7 @@ submitUpload?.addEventListener("click", (e) => {
 
     const commentBtn = document.createElement("button");
     commentBtn.textContent = "Post";
+    commentBtn.classList.add("gap");
 
     commentBtn.onclick = async () => {
 
@@ -445,6 +446,8 @@ submitUpload?.addEventListener("click", (e) => {
 
     const btn = document.createElement("button");
     btn.textContent = "Post";
+    btn.classList.add("gap");
+
 
     btn.onclick = async () => {
 
