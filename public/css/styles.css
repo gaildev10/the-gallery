@@ -71,6 +71,7 @@
     border-radius: 30px;
     border: none;
     background: #d49595;
+    color: black;
     cursor: pointer;
   }
   
@@ -88,7 +89,7 @@
   
   #uploadForm input,
   #uploadForm textarea {
-    width: 95%;
+    width: 90%;
     padding: 10px;
     margin-bottom: 12px;
     border-radius: 8px;
@@ -542,7 +543,7 @@
 
 
 input {
-  width: 250px;
+  width: 150px;
   
  }
 

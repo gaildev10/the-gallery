@@ -10,7 +10,13 @@
           "id": 1773238165845,
           "name": "Gail Giles",
           "text": "comment",
-          "replies": []
+          "replies": [
+            {
+              "id": 1773241892230,
+              "name": "Gail Giles",
+              "text": "This is a very long reply to express what a wonderful time I had at this wedding."
+            }
+          ]
         }
       ]
     },
