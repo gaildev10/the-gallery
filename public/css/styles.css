@@ -34,6 +34,12 @@
     height: 290px;
     
   }
+
+ h1 {
+    text-shadow: 2px 2px 4px #000,
+    -2px -2px 4px #fff,
+    0 0 20px #ff0080
+  }
   
   /* NAV */
   .nav-buttons {
@@ -85,7 +91,7 @@
   
   /* POSTS */
   .post {
-    max-width: calc(100% - 600px);
+    max-width: calc(100% - 400px);
     margin: 75px auto;
     background: white;
     padding: 30px;
@@ -523,11 +529,16 @@
   }
 }
 
-input {
+/* input {
  width: 450px;
  
-}
+} */
 
+
+input {
+  width: 250px;
+  
+ }
 
 /* LOGOUT BUTTON */
 
