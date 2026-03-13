@@ -195,20 +195,60 @@ submitUpload?.addEventListener("click", (e) => {
   ===================================================== */
   function renderPost(post) {
 
+    
     const postBox = document.createElement("div");
     postBox.className = "post";
 
     const isVideo = /\.(mp4|mov|webm)$/i.test(post.media);
 
+    let mediaElement;
+
     if (isVideo) {
+    
       const video = document.createElement("video");
       video.src = post.media;
+      video.onclick = () => openLightbox(post.media, true);
+
       video.controls = true;
+      video.loading = "lazy";
+    
+      mediaElement = video;
       postBox.appendChild(video);
+    
     } else {
+    
       const img = document.createElement("img");
       img.src = post.media;
+      img.onclick = () => openLightbox(post.media, false);
+      img.loading = "lazy";
+    
+      mediaElement = img;
       postBox.appendChild(img);
+    }
+    
+    
+    /* ============================
+       DOWNLOAD BUTTON
+    ============================ */
+    
+    if(currentUser){
+    
+      const downloadBtn = document.createElement("button");
+      downloadBtn.textContent = "⬇ Download";
+      downloadBtn.className = "download-btn";
+    
+      downloadBtn.onclick = () => {
+    
+        const link = document.createElement("a");
+        link.href = post.media;
+        link.download = "wedding-memory";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    
+      };
+    
+      postBox.appendChild(downloadBtn);
     }
 
     const desc = document.createElement("p");
@@ -527,3 +567,42 @@ if(logoutBtn){
     window.location.href = "login.html";
   });
 }
+
+
+/* =============================
+LIGHTBOX
+============================= */
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxVideo = document.getElementById("lightboxVideo");
+const lightboxClose = document.getElementById("lightboxClose");
+
+function openLightbox(src,isVideo){
+
+  lightbox.classList.remove("hidden");
+
+  if(isVideo){
+    lightboxVideo.src = src;
+    lightboxVideo.style.display = "block";
+    lightboxImage.style.display = "none";
+  }else{
+    lightboxImage.src = src;
+    lightboxImage.style.display = "block";
+    lightboxVideo.style.display = "none";
+  }
+
+}
+
+function closeLightbox(){
+  lightbox.classList.add("hidden");
+  lightboxVideo.pause();
+}
+
+lightboxClose.onclick = closeLightbox;
+
+lightbox.onclick = (e)=>{
+  if(e.target === lightbox){
+    closeLightbox();
+  }
+};

@@ -40,6 +40,11 @@
     -2px -2px 4px #fff,
     0 0 20px #ff0080
   }
+
+  .name {
+    height: 30px;
+    width: 200px;
+  }
   
   /* NAV */
   .nav-buttons {
@@ -559,6 +564,7 @@ input {
   font-family: Georgia, serif;
   font-size: 15px;
   transition: all 0.2s ease;
+  color:#000
 }
 
 .logout-btn:hover{
@@ -662,3 +668,133 @@ UPLOAD SPINNER
   background:#d49595;
   transition:width .25s;
   }
+
+
+  /* ===============================
+   MASONRY GALLERY
+================================ */
+
+.post  {
+  column-count: 4;
+  column-gap: 16px;
+  padding: 20px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .post {
+    column-count: 3;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .post {
+    column-count: 2;
+  }
+}
+
+/* Small phones */
+@media (max-width: 450px) {
+  .post {
+    column-count: 1;
+  }
+}
+
+.post {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.post img,
+.post video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+.post video {
+  max-height: 500px;
+}
+
+.post {
+  animation: fadeUp 0.4s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.download-btn{
+  margin:10px;
+  padding:6px 12px;
+
+  background:#f2f2f2;
+  border:none;
+  border-radius:6px;
+
+  font-size:13px;
+  cursor:pointer;
+
+  transition:all 0.2s ease;
+}
+
+.download-btn:hover{
+  background:#e2e2e2;
+  transform:scale(1.05);
+}
+
+
+/* =============================
+LIGHTBOX VIEWER
+============================= */
+
+.lightbox{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+
+  background:rgba(0,0,0,0.92);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  z-index:9999;
+}
+
+.lightbox img,
+.lightbox video{
+  max-width:90%;
+  max-height:90%;
+  border-radius:8px;
+}
+
+.lightbox-close{
+  position:absolute;
+  top:20px;
+  right:30px;
+
+  color:white;
+  font-size:40px;
+  cursor:pointer;
+}
+
+.hidden{
+  display:none;
+}

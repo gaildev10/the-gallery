@@ -1,30 +1,10 @@
 {
   "wedding": [
     {
-      "id": 1773160672602,
+      "id": 1773417601278,
       "username": "Gail Giles",
-      "description": "a",
-      "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773160671/jjhoh0s05slmdb32bh4s.jpg",
-      "comments": [
-        {
-          "id": 1773238165845,
-          "name": "Gail Giles",
-          "text": "comment",
-          "replies": [
-            {
-              "id": 1773241892230,
-              "name": "Gail Giles",
-              "text": "This is a very long reply to express what a wonderful time I had at this wedding."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1773160615805,
-      "username": "Gail Giles",
-      "description": "jj",
-      "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773160615/ykeenqavhjgx1eoqu3uh.jpg",
+      "description": "The music was incredible",
+      "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773417600/weatwbkwpz3krpf3gckr.jpg",
       "comments": []
     },
     {
@@ -33,20 +13,6 @@
       "description": "jj",
       "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773159190/ndse92l6sdwmktbohpce.png",
       "comments": []
-    },
-    {
-      "id": 1773159023929,
-      "username": "Gail Giles",
-      "description": "me",
-      "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773159023/bhk1p47qpblj98pxjhwf.jpg",
-      "comments": [
-        {
-          "id": 1773239086797,
-          "name": "Gail Giles",
-          "text": "comment",
-          "replies": []
-        }
-      ]
     },
     {
       "id": 1772568000135,
@@ -58,7 +24,13 @@
           "id": 1772720603886,
           "name": "Gail Giles",
           "text": "What a wonderful day!",
-          "replies": []
+          "replies": [
+            {
+              "id": 1773417375113,
+              "name": "Gail Giles",
+              "text": "A wonderful evening"
+            }
+          ]
         }
       ]
     },
@@ -101,13 +73,6 @@
     }
   ],
   "shower": [
-    {
-      "id": 1773161165256,
-      "username": "Gail Giles",
-      "description": "jg",
-      "media": "https://res.cloudinary.com/djjywizmk/image/upload/v1773161164/kqltsoo2jsmz4iah2lpt.jpg",
-      "comments": []
-    },
     {
       "id": 1773160790920,
       "username": "Gail Giles",

@@ -1,0 +1,670 @@
+
+  
+   body {
+    margin: 0;
+    font-family: Georgia, serif;
+    /* background: #f4f4f4; */
+    /* background: #d7a6a6; */
+    background: #d49595;
+  }
+  
+  /* COVER */
+  .cover {
+    background: url("../images/cover2.png") center/cover no-repeat;
+    /* height: 70vh; */
+    height: 50vh;
+    position: relative;
+  }
+.date {
+  margin-top: 65px;
+}
+
+  
+  .index-cover {
+    height: 50vh;
+  }
+  
+  
+ 
+  .overlay {
+    background: rgba(0,0,0,0.35);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    height: 290px;
+    
+  }
+
+ h1 {
+    text-shadow: 2px 2px 4px #000,
+    -2px -2px 4px #fff,
+    0 0 20px #ff0080
+  }
+
+  .name {
+    height: 30px;
+    width: 200px;
+  }
+  
+  /* NAV */
+  .nav-buttons {
+    background: #d7a6a6;
+    text-align: center;
+    padding: 15px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .nav-buttons a {
+    margin: 5px;
+    padding: 8px 16px;
+    background: white;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+  }
+  
+.gap {
+  margin-left: 4px;
+}
+ 
+
+
+  /* UPLOAD */
+  .upload-btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    background: #d49595;
+    color: black;
+    cursor: pointer;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  #uploadForm {
+    max-width: 500px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  #uploadForm input,
+  #uploadForm textarea {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  /* POSTS */
+  .post {
+    max-width: calc(100% - 400px);
+    margin: 75px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+  }
+  
+  /* .post img,
+  .post video {
+    width: 100%;
+    max-height: 600px;
+    object-fit: contain;
+    background: black;
+    border-radius: 10px;
+  } */
+
+
+ .post img,
+  .post video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    
+  }
+
+  .post video  {
+    max-height: 500px;
+  }
+
+  .post {
+    animation: fadeUp 0.4s ease;
+  }
+
+  .post {
+    break-inside: avoid;
+    margin-bottom: 16px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  }
+
+  
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* .post img,
+  .post video {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+  background: black;
+  } */
+  
+  /* .post img,
+  .post video {
+    width: 8%;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+  } */
+
+
+    
+  /* MEDIA */
+  /* .post img,
+  .post video {
+    width: 100%;
+    /* max-height: 600px; */
+    /* max-height: 500px; */ */
+    /* object-fit: contain; */
+    /* object-fit: cover;
+    background: black;
+    border-radius: 12px;
+    display: block;
+    margin: 20px auto;
+  }
+
+
+  
+  
+  #actions button {
+    margin-right: 8px;
+  } */
+
+
+  /* Wedding Party Section */
+
+.wedding-party{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.party-title{
+  font-size:32px;
+  margin-bottom:40px;
+  font-family: serif;
+}
+
+/* Grid layout */
+.party-grid{
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:40px;
+  max-width:700px;
+  margin:auto;
+}
+
+/* Card */
+.party-card{
+  background:white;
+  border-radius:22px;
+  padding:20px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.08);
+  text-align:center;
+}
+
+/* Image */
+.party-card img{
+  width:160px;
+  height:160px;
+  object-fit:cover;
+  border-radius:18px;
+  display:block;
+  margin:0 auto 15px auto;
+}
+
+/* Name */
+.party-card h3{
+  font-size:20px;
+  margin:5px 0;
+  font-family: serif;
+}
+
+/* Role */
+.party-card p{
+  color:#777;
+  font-size:16px;
+}
+  
+  /* COMMENTS */
+  .comment-container {
+    background: #f0f0f0;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+  
+  .comment-actions  {
+    margin-bottom: 10px;
+    display: flex;
+    gap: 6px;
+   
+  
+    
+  }
+  .post-actions  {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 6px;
+    
+     
+  }
+  
+  .reply-container {
+    background: #e6e6e6;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 8px;
+    margin-left: 30px;
+  }
+  
+  .comment-actions button,
+  .reply-actions button {
+    margin-right: 6px;
+    margin-top: 6px;
+    
+  }
+  
+  /* INDEX FEATURE */
+  .featured-image-section {
+    margin-top: 40px;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #eee;
+    margin-top: 40px;
+  }
+  
+  .comment-container {
+    background: #f5f5f5;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+  
+  .reply-container {
+    background: #ffffff;
+    padding: 12px;
+    margin: 12px 0 12px 40px;
+    border-left: 3px solid #ddd;
+    border-radius: 6px;
+  }
+  
+  .nested-reply-container {
+    background: #fafafa;
+    padding: 10px;
+    margin: 10px 0 10px 40px;
+    border-left: 2px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .replies-wrapper {
+    margin-top: 10px;
+  }
+  
+  /* .comment-actions,
+  .reply-actions {
+    margin-top: 10px;
+  } */
+
+  .comment-actions,
+.reply-actions {
+  display: flex;
+  align-items: center;
+  gap:6px;              /* space between buttons */
+  flex-wrap: nowrap;     /* prevent line break */
+  margin-bottom: 10px;
+
+}
+  
+
+
+  .reply-input,
+  .nested-reply-input {
+    margin-top: 10px;
+
+  }
+  
+  .reply-container {
+    margin-left: 30px;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .comment-actions {
+    position: relative;
+    z-index: 1;
+  }
+  
+
+  /* ===============================
+   CONFIRM MODAL
+================================= */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+}
+
+.modal-buttons {
+  margin-top: 15px;
+}
+
+.modal-buttons button {
+  margin: 0 8px;
+  padding: 6px 14px;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  width: 400px;
+  border-radius: 12px;
+}
+
+.modal-content textarea {
+  width: 100%;
+  height: 100px;
+  margin-bottom: 15px;
+}
+
+.modal-actions {
+  text-align: right;
+}
+
+.modal-actions button {
+  margin-left: 10px;
+}
+
+
+/* CAROUSEL SECTION */
+
+.carousel-section{
+  padding:100px 20px;
+  text-align:center;
+  background:#fafafa;
+  margin-top: 60px;
+  margin-bottom: 60px;
+  }
+  
+  .carousel-title{
+  font-size:38px;
+  margin-bottom:40px;
+  font-family:serif;
+  }
+  
+  /* CONTAINER */
+  
+  .carousel-container{
+  position:relative;
+  max-width:900px;
+  margin:auto;
+  overflow:hidden;
+  }
+  
+  /* TRACK */
+  
+  .carousel-track{
+  display:flex;
+  transition:transform .6s ease;
+  }
+  
+  /* CARD */
+  
+  .carousel-card{
+  min-width:100%;
+  display:flex;
+  justify-content:center;
+  }
+  
+  .carousel-card img{
+  width:350px;
+  height:350px;
+  object-fit:cover;
+  border-radius:50%;
+  box-shadow:0 15px 40px rgba(0,0,0,0.15);
+  }
+  
+  /* BUTTONS */
+  
+  .carousel-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:white;
+  border:none;
+  font-size:28px;
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  cursor:pointer;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+  }
+  
+  .prev{
+  left:10px;
+  }
+  
+  .next{
+  right:10px;
+  }
+  
+  /* MOBILE */
+  
+  @media(max-width:768px){
+  
+  .carousel-card img{
+  width:260px;
+  height:260px;
+  }
+  
+  }
+
+
+/* Smooth fade + slight slide */
+.fade-in {
+  opacity: 0;
+  transform: translateY(8px);
+  /* animation: fadeInSmooth 0.35s ease forwards; */
+  animation: fadeInSmooth 0.5s ease-out forwards;
+}
+
+@keyframes fadeInSmooth {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* input {
+ width: 450px;
+ 
+} */
+
+
+input {
+  width: 150px;
+  
+ }
+
+/* LOGOUT BUTTON */
+
+.logout-btn{
+  margin-left: 12px;
+  padding: 8px 16px;
+  background: #d49595;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  transition: all 0.2s ease;
+  color:#000
+}
+
+.logout-btn:hover{
+  /* background: #f3f3f3; */
+  background: #d49595;
+  transform: translateY(-1px);
+}
+
+.logout-btn:active{
+  transform: translateY(0);
+}
+
+
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background-image: url("/images/cover.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Dark overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+/* Text container */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  padding: 20px;
+  max-width: 700px;
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+
+  .hero {
+    min-height: 320px;
+    background-position: center;
+  }
+
+  .hero-content h1 {
+    font-size: 1.6rem;
+  }
+
+}
+
+/* =========================
+UPLOAD SPINNER
+========================= */
+
+.upload-status{
+  margin-top:15px;
+  text-align:center;
+  }
+  
+  /* Spinner */
+  
+  .spinner{
+  width:32px;
+  height:32px;
+  border:4px solid #ddd;
+  border-top:4px solid #d49595;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+  margin:10px auto;
+  }
+  
+  @keyframes spin{
+  0%{transform:rotate(0deg)}
+  100%{transform:rotate(360deg)}
+  }
+  
+  /* Progress bar */
+  
+  .progress-bar-wrapper{
+  width:100%;
+  height:8px;
+  background:#eee;
+  border-radius:6px;
+  margin-top:10px;
+  overflow:hidden;
+  }
+  
+  .progress-bar{
+  height:100%;
+  width:0%;
+  background:#d49595;
+  transition:width .25s;
+  }
